@@ -1,8 +1,6 @@
 # Elering
 
-Prix et tarifs réseau estoniens (données ouvertes)
-
-_Intégration Elering pour Gladys Assistant._
+Estonian electricity prices (Nord Pool) from the Elering open data: price device, scene trigger and actions, dashboard widget.
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 

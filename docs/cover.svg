@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2f5b"/>
+      <stop offset="1" stop-color="#1f6fb5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <g transform="translate(70 270)" fill="#f2c200">
+    <rect x="0" y="80" width="46" height="70" rx="6" opacity="0.55"/>
+    <rect x="62" y="30" width="46" height="120" rx="6" opacity="0.75"/>
+    <rect x="124" y="60" width="46" height="90" rx="6" opacity="0.55"/>
+    <rect x="186" y="-30" width="46" height="180" rx="6"/>
+    <rect x="248" y="40" width="46" height="110" rx="6" opacity="0.75"/>
+    <rect x="310" y="90" width="46" height="60" rx="6" opacity="0.55"/>
+  </g>
+  <path d="M590 70 L520 190 H580 L550 290 L660 150 H600 L640 70 Z" fill="#f2c200"/>
+  <text x="70" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="96" font-weight="bold" fill="#ffffff">Elering</text>
+  <text x="74" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#cfe4f7">Estonian electricity prices</text>
+  <rect x="70" y="440" width="660" height="4" fill="#ffffff" opacity="0.4"/>
+  <text x="70" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#ffffff">Nord Pool · EUR/kWh · Gladys Assistant</text>
+</svg>
