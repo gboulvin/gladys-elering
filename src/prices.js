@@ -80,18 +80,23 @@ export function priceKwh(eurPerMwh, vatPercent) {
   return Math.round((eurPerMwh / 1000) * (1 + vatPercent / 100) * 1e5) / 1e5;
 }
 
+// Built once: each Intl.DateTimeFormat holds native memory the GC does not
+// see, so creating one per call makes the container grow until it is killed.
+const DAY_FORMAT = new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE });
+const TIME_FORMAT = new Intl.DateTimeFormat('en-GB', {
+  timeZone: TIME_ZONE,
+  hour: '2-digit',
+  minute: '2-digit',
+});
+
 /** Calendar day (YYYY-MM-DD) of a moment, on the Estonian clock. */
 export function localDay(ms) {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE }).format(new Date(ms));
+  return DAY_FORMAT.format(new Date(ms));
 }
 
 /** HH:MM of a moment, on the Estonian clock. */
 export function localTime(ms) {
-  return new Intl.DateTimeFormat('en-GB', {
-    timeZone: TIME_ZONE,
-    hour: '2-digit',
-    minute: '2-digit',
-  }).format(new Date(ms));
+  return TIME_FORMAT.format(new Date(ms));
 }
 
 export function levelOf(price, config) {
